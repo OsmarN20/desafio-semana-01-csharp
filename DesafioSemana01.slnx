@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Itens de Solução/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="Desafio Bônus/Desafio Bônus.csproj" Id="f85ed238-95e7-498f-8568-6a65cc1fe18c" />
+  <Project Path="Exercício 1 - Apresentação Pessoal/Exercício 1 - Apresentação Pessoal.csproj" Id="18630792-32c3-42d9-b3a3-99d4b5138f19" />
+  <Project Path="Exercício 2 - Cadastro de Produto/Exercício 2 - Cadastro de Produto.csproj" />
+  <Project Path="Exercício 3 - Calculadora Simples/Exercício 3 - Calculadora Simples.csproj" />
+  <Project Path="Exercício 4 - Verificador de Idade/Exercício 4 - Verificador de Idade.csproj" />
+  <Project Path="Exercício 5 - Primeira Função/Exercício 5 - Primeira Função.csproj" Id="93c7515b-5dc5-4d00-bc9b-8785a064a0bd" />
+</Solution>
