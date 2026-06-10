@@ -10,4 +10,9 @@
 }
 
 var resultado = CalcularMedia();
+Console.WriteLine("=======Calcudor de Média=======\n");
+Console.WriteLine($"Primeira Nota: 7");
+Console.WriteLine($"Segunda Nota: 5");
+Console.WriteLine($"Terceira Nota: 9\n");
 Console.WriteLine($"Á média é: {resultado}");
+Console.WriteLine("\n===============================");
